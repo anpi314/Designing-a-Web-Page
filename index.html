@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join SocialNet - Create Account</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="registration-container">
+        <div class="logo">
+            <i class="fas fa-users"></i>
+            <h2>SocialNet</h2>
+            <p class="text-muted">Connect with friends around the world</p>
+        </div>
+
+        <form id="registrationForm" novalidate>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <input type="text" class="form-control" id="firstName" name="firstName" placeholder="First Name" required>
+                        <label for="firstName"><i class="fas fa-user me-2"></i>First Name</label>
+                        <div class="invalid-feedback"></div>
+                        <div class="valid-feedback">Looks good!</div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <input type="text" class="form-control" id="lastName" name="lastName" placeholder="Last Name" required>
+                        <label for="lastName"><i class="fas fa-user me-2"></i>Last Name</label>
+                        <div class="invalid-feedback"></div>
+                        <div class="valid-feedback">Looks good!</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-floating">
+                <input type="email" class="form-control" id="email" name="email" placeholder="Email" required>
+                <label for="email"><i class="fas fa-envelope me-2"></i>Email Address</label>
+                <div class="invalid-feedback"></div>
+                <div class="valid-feedback">Perfect!</div>
+            </div>
+
+            <div class="form-floating">
+                <input type="text" class="form-control" id="username" name="username" placeholder="Username" required>
+                <label for="username"><i class="fas fa-at me-2"></i>Username</label>
+                <div class="invalid-feedback"></div>
+                <div class="valid-feedback">Available!</div>
+            </div>
+
+            <div class="form-floating">
+                <input type="tel" class="form-control" id="phone" name="phone" placeholder="Phone" required>
+                <label for="phone"><i class="fas fa-phone me-2"></i>Phone Number</label>
+                <div class="invalid-feedback"></div>
+                <div class="valid-feedback">Valid number!</div>
+            </div>
+
+            <div class="form-floating">
+                <div class="birth-date-container">
+                    <label class="birth-date-label"><i class="fas fa-calendar me-2"></i>Date of Birth</label>
+                    <div class="birth-date-selectors">
+                        <select class="form-control birth-select" id="birthDay" name="birthDay" required>
+                            <option value="">Day</option>
+                        </select>
+                        <select class="form-control birth-select" id="birthMonth" name="birthMonth" required>
+                            <option value="">Month</option>
+                        </select>
+                        <select class="form-control birth-select" id="birthYear" name="birthYear" required>
+                            <option value="">Year</option>
+                        </select>
+                    </div>
+                    <div class="invalid-feedback"></div>
+                    <div class="valid-feedback">Got it!</div>
+                </div>
+            </div>
+
+            <div class="form-floating">
+                <input type="password" class="form-control" id="password" name="password" placeholder="Password" required>
+                <label for="password"><i class="fas fa-lock me-2"></i>Password</label>
+                <div class="password-strength">
+                    <div class="password-strength-bar" id="strengthBar"></div>
+                </div>
+                <div class="invalid-feedback"></div>
+                <div class="valid-feedback">Strong password!</div>
+                <small class="text-muted">At least 8 characters with uppercase, lowercase, number & special character</small>
+            </div>
+
+            <div class="form-floating">
+                <input type="password" class="form-control" id="confirmPassword" name="confirmPassword" placeholder="Confirm Password" required>
+                <label for="confirmPassword"><i class="fas fa-lock me-2"></i>Confirm Password</label>
+                <div class="invalid-feedback"></div>
+                <div class="valid-feedback">Passwords match!</div>
+            </div>
+
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="terms" name="terms" required>
+                <label class="form-check-label" for="terms">
+                    I agree to the <a href="#" class="text-decoration-none">Terms of Service</a> and <a href="#" class="text-decoration-none">Privacy Policy</a>
+                </label>
+                <div class="invalid-feedback">You must agree to the terms</div>
+            </div>
+
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="newsletter" name="newsletter">
+                <label class="form-check-label" for="newsletter">
+                    Subscribe to our newsletter for updates and exclusive content
+                </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="submitBtn">
+                <span class="loading spinner-border spinner-border-sm me-2"></span>
+                Create Account
+            </button>
+
+            <div class="success-message" id="successMessage">
+                <i class="fas fa-check-circle fa-2x mb-2"></i>
+                <h5>Account Created Successfully!</h5>
+                <p>Welcome to SocialNet! Check your email for verification.</p>
+            </div>
+        </form>
+
+        <div class="social-login">
+            <div class="social-divider">
+                <span>or sign up with</span>
+            </div>
+            
+            <div class="social-buttons">
+                <button type="button" class="btn btn-social btn-google">
+                    <i class="fab fa-google"></i>
+                </button>
+                <button type="button" class="btn btn-social btn-facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </button>
+                <button type="button" class="btn btn-social btn-github">
+                    <i class="fab fa-github"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="login-link">
+            Already have an account? <a href="#">Sign in here</a>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
